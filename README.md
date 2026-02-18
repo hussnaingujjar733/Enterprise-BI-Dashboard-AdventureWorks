@@ -23,7 +23,6 @@ As the **Lead BI Developer**, I architected the core engine of this report, focu
 ---
 
 ## 📸 Dashboard Preview
-![Dashboard Executive Summary]([LINK_TO_IMAGE])
 *The Executive Summary page featuring high-level KPI "Docks" and trend analysis.*
 
 ---
